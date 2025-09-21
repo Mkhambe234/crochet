@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; max-width: 900px; margin: auto; padding: 20px; }
+header, section, footer { margin-bottom: 20px; }
+h1, h2 { color: #886b3a; }
+img, video { max-width: 100%; height: auto; }
+fieldset { border: 1px solid #ccc; padding: 10px; margin: 10px; }
+legend { font-weight: bold; }
+label { display: block; margin-top: 8px; }
+input, textarea, select, button { width: 100%; padding: 8px; margin-top: 4px; }
